@@ -2,3 +2,6 @@ fastapi
 uvicorn
 nbtlib
 numpy
+gunicorn
+uvloop
+httptools
