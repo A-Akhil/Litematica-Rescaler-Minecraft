@@ -1,0 +1,7 @@
+* {
+  box-sizing: border-box;
+}
+
+input[type="radio"] {
+  accent-color: #6366f1;
+}

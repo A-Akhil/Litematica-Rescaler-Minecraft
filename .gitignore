@@ -1,0 +1,11 @@
+rough_note.md
+venv/
+__pycache__/
+*.pyc
+*.log
+.env
+.DS_Store
+
+*.litematic
+*.md
+!README.md
